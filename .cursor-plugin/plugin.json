@@ -1,0 +1,15 @@
+{
+  "name": "rankium",
+  "displayName": "Rankium",
+  "version": "0.8.1",
+  "description": "Your website traffic, sources, advertising and search visibility, read by your AI assistant.",
+  "author": {
+    "name": "Rankium",
+    "url": "https://rankium.io"
+  },
+  "homepage": "https://rankium.io",
+  "repository": "https://github.com/godimittry90/rankium-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["analytics", "seo", "mcp", "search-console", "traffic", "marketing", "rankium"],
+  "mcpServers": "./mcp.json"
+}
