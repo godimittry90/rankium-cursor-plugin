@@ -1,5 +1,7 @@
 # Rankium for Cursor
 
+[![AllMCPs Verified](https://allmcps.com/api/badge/rankium)](https://allmcps.com/mcp/rankium?verify=8233bcc4-7a9f-4c43-b787-77f641b9038e)
+
 Connect Cursor to your Rankium account via MCP to read your real website traffic, traffic sources, ad signals, Google & Bing search performance, GA4 data, AI referrals, conversions, and site audits.
 
 ## Setup
